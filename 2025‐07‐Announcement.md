@@ -6,6 +6,6 @@ It is currently widely utilized at:
 The University of Illinois - Urbana/Champaign: https://illinois.edu/
 W3C ARIA Authoring Practices: https://www.w3.org/WAI/ARIA/apg/
 
-Additionally, SkipTo.js can be used on any website (.e.g. as an assistive technology) through browser extensions available for Edge, Chrome, Firefox, and Opera, providing an excellent way to test its functionality.
+Additionally, SkipTo.js can be used on any website (.e.g. as an assistive technology) through browser extensions available for Edge, Chrome, Firefox, and Opera, providing an excellent way to test its functionality.  The extensions include single key shortcuts for navigating landmark regions and headers on a page, similar to the commands used by screen readers.
 
-Please note that SkipTo.js is open-source and can be used freely.  It also does not collect or transmit any user data
+Please note that SkipTo.js is open-source and can be used freely.  It also does not collect or transmit any user data.
