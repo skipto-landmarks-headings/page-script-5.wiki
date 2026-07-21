@@ -1,10 +1,11 @@
-Skipto.js is a major evolution to the "Skip To Main" link for meeting the WCAG 2.4.1 Bypass Blocks requirement.  The SkipTo.js script can be added to any web page.  The script creates a popup menu of the most important landmark regions and headings on the web page, so not only can people navigate to the "main" content they can also navigate to other important regions on a web page using only the keyboard.  Since the list is automatically generated it guarantees no more broken links to the main content.  It is also a great way to promote the proper use of landmark regions and headings within your organization. It can be configured for the "Skip To Content" button to be hidden or visible at the top of the page when the page loads. 
+SkipTo.js Version 5.11 is now available: https://skipto-landmarks-headings.github.io/page-script-5/
 
-It is widely used at the [University of Illinois - Urbana/Champaign](https://illinois.edu/) and by the [W3C ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/).  
+This version represents a significant evolution of the "Skip To Main" link, addressing the WCAG 2.4.1 Bypass Blocks requirement. The SkipTo.js script can be integrated into any web page, creating a popup menu that highlights the most important landmark regions and headings. This allows users to navigate not only to the "main" content but also to other important areas of a web page using just the keyboard. The automatically generated list ensures there are no broken links to page content, promoting the effective use of landmark regions and headings within organizations.
 
-Version 5.11 is now available:
-https://skipto-landmarks-headings.github.io/page-script-5/ 
+It is currently widely utilized at:
+The University of Illinois - Urbana/Champaign: https://illinois.edu/
+W3C ARIA Authoring Practices: https://www.w3.org/WAI/ARIA/apg/
 
-SkipTo.js can also be used on any website by using browser extensions for Edge, Chrome, Firefox and Opera.   The extensions are a good way to test it out on your websites.
+Additionally, SkipTo.js can be used on any website (.e.g. as an assistive technology) through browser extensions available for Edge, Chrome, Firefox, and Opera, providing an excellent way to test its functionality.
 
-NOTE: SkipTo.js is open-source and can be freely used.
+Please note that SkipTo.js is open-source and can be used freely.  It also does not collect or transmit any user data
